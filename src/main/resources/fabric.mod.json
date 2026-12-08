@@ -1,0 +1,40 @@
+{
+	"schemaVersion": 1,
+	"id": "polymc-extra",
+	"version": "${version}",
+	"name": "PolyMc-Extra",
+	"description": "An attempt to make mods compatible with vanilla clients.",
+	"authors": [
+		"稀神灵梦"
+	],
+	"contact": {
+		"sources": "https://github.com/SAGUMEDREAM/PolyMc-Extra"
+	},
+	"license": "MIT",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"cc.thonly.polymc_extra.PolyMcExtra"
+		]
+	},
+	"mixins": [
+		"polymc-extra.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.16.0",
+		"minecraft": ">=26.1",
+		"java": ">=21",
+		"fabric-api": "*",
+		"polymer-core": "*"
+	},
+	"suggests": {
+		"another-mod": "*",
+		"polymc": "*"
+	},
+	"accessWidener": "polymc-extra.accesswidener",
+    "jars": [
+    {
+      "file": "META-INF/jars/resource-locator-api-0.8.0+26.3.jar"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "required": true,
+  "package": "cc.thonly.polymc_extra.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "AbstractBlockMixin",
+    "AbstractBlockStateMixin",
+    "BuiltInRegistriesAccessor",
+    "BuiltInRegistriesMixin",
+    "ByteBufCodecsMixin",
+    "ClientboundUpdateTagsPacketMixin",
+    "GuiPolyImplementationMixin",
+    "MappedRegistryMixin",
+    "MinecraftServerMixin",
+    "PropertyMapMixin",
+    "RegistryMixin",
+    "accessor.EntityAccessor",
+    "accessor.FabricEntityDataRegistryImplAccessor",
+    "accessor.MenuTypeAccessor",
+    "accessor.ResourcePackCreatorAccessor",
+    "accessor.TagPacketSerializerAccessor",
+    "accessor.ThrowableItemProjectileAccessor",
+    "balm.RemotePlayerModListMixin",
+    "bil.AnimatedEntityMixin",
+    "bil.ElementUpdateListenerMixin",
+    "enchantment.EnchantmentEntityEffectMixin",
+    "enchantment.EnchantmentLocationBasedEffectMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "overwrites": {
+    "requireAnnotations": true
+  },
+  "client": [
+    "client.BlockElementMixin"
+  ]
+}
